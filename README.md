@@ -140,7 +140,7 @@ plt.show()
 
 
 ### Dilation
-
+=
 - Original image is displayed.
 - Dilated image is displayed.
 - The thickness of the characters increases.
